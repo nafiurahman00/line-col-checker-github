@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Line/Col Checker",
+  "version": "1.0.0",
+  "description": "Hover over code on GitHub to see the line number and column (character offset) under the cursor.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GitHub Line/Col Checker"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
